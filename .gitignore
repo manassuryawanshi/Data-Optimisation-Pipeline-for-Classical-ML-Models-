@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+.env.local
+
+# Local Runtime Data & Database
+data/
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# University Handbook PDF (keep local)
+FYP_Report_Handbook.pdf
